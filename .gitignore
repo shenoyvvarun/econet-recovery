@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.econet-recovery/
+econet_registration*.json
+registration-*.json
+*.tmp
